@@ -1,0 +1,16 @@
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.exe
+*.dll
+*.pdb
+*.mdf
+*.ldf
+__pycache__/
+*.db
+Thumbs.db
+desktop.ini
